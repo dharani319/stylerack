@@ -1,0 +1,8 @@
+{
+  "name": "StyleRack",
+  "description": "StyleRack — Online clothing showcase featuring curated collections, semantic figure galleries, hover micro-interactions, and real-time JavaScript cart totals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
